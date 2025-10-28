@@ -10,7 +10,7 @@ It uses **React**, **Vite**, and **IndexedDB** (via Dexie.js) to handle all the 
 
 You can see the live, deployed version here:
 
-[**https://dt-customer-list-mw4xcew7h-maithilis-projects-adcb6d7a.vercel.app/**](https://dt-customer-list-mw4xcew7h-maithilis-projects-adcb6d7a.vercel.app/)
+[**https://dt-customer-list-a1mz.vercel.app/**](https://dt-customer-list-a1mz.vercel.app/)
 
 **Note:** The first time you load the site, it will take a few seconds to generate the 10,000 customer records. After that, it will load instantly.
 
