@@ -1,16 +1,30 @@
-# React + Vite
+# DoubleTick Customer List App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project is a high-performance React UI built to display, search, and sort a large customer list (originally 1 million, now set to 10,000 for faster loading).
 
-Currently, two official plugins are available:
+It uses **React**, **Vite**, and **IndexedDB** (via Dexie.js) to handle all the data entirely in the browser.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Live Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+You can see the live, deployed version here:
 
-## Expanding the ESLint configuration
+[**https://dt-customer-list-mw4xcew7h-maithilis-projects-adcb6d7a.vercel.app/**](https://dt-customer-list-mw4xcew7h-maithilis-projects-adcb6d7a.vercel.app/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Note:** The first time you load the site, it will take a few seconds to generate the 10,000 customer records. After that, it will load instantly.
+
+---
+
+## 💻 How to Run Locally
+
+1.  **Clone the project** (or download the files) to your computer.
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+3.  **Run the dev server:**
+    ```bash
+    npm run dev
+    ```
+4.  Open `http://localhost:5173` (or whatever URL the terminal shows) in your browser.
